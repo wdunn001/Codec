@@ -472,6 +472,24 @@ Run **only** when every pre-publish box above is ticked or struck.
       Codec tag.
 - [ ] `git push --tags` to both repos.
 
+### 9.5 · License metadata (added after the 2026-12 AGPLv3 relicense)
+
+Codec relicensed from BUSL-1.1 to AGPLv3 in December 2026, but every
+package manifest had been declaring `MIT` since an earlier relicense that
+never got fully propagated past the root `LICENSE` file. The next release
+after any future relicense MUST NOT repeat that drift.
+
+- [ ] Every package manifest's license field (`package.json` ×8,
+      `pyproject.toml` ×2 for `codecai` and `codec-supervisor`,
+      `Cargo.toml`, `Codec.Net.csproj`'s `PackageLicenseExpression`,
+      `pom.xml`'s `<licenses>` block, `vcpkg.json`, and the
+      `SPDX-License-Identifier` comment in `packages/c/CMakeLists.txt`)
+      matches the root `LICENSE` file's actual license, not whatever it
+      said at the last relicense.
+- [ ] Registry pages reflect the current license post-publish: npm,
+      PyPI, crates.io, NuGet, and Maven Central all show the same
+      license string for the new version.
+
 ### 10 · Package publishes
 
 Each step has its own credentials; run one at a time so a failure halts

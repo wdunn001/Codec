@@ -15,7 +15,7 @@
     <Version>0.5.0</Version>
     <Authors>wdunn001 and contributors</Authors>
     <Description>Isomorphic tokenizer + detokenizer for the Codec binary transport protocol. Decodes streaming token IDs from Codec-compliant servers (vLLM, SGLang) and encodes text into IDs for the bidirectional path.</Description>
-    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageLicenseExpression>AGPL-3.0-or-later</PackageLicenseExpression>
     <PackageProjectUrl>https://github.com/wdunn001/Codec</PackageProjectUrl>
     <RepositoryUrl>https://github.com/wdunn001/Codec</RepositoryUrl>
     <RepositoryType>git</RepositoryType>

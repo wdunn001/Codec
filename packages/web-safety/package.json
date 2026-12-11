@@ -2,7 +2,7 @@
   "name": "@codecai/web-safety",
   "version": "0.5.0",
   "description": "Optional client-side safety layer for the Codec binary transport: prefilter (secrets / PII / high-entropy detection) and classifier registry. Pairs with @codecai/web; ships zero classifier weights of its own.",
-  "license": "MIT",
+  "license": "AGPL-3.0-or-later",
   "type": "module",
   "main": "./dist/cjs/index.cjs",
   "module": "./dist/esm/index.js",

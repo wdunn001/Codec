@@ -209,4 +209,4 @@ The architectural payoff: at gateway scale (thousands of concurrent agent sessio
 
 ## License
 
-MIT.
+AGPL-3.0-or-later.

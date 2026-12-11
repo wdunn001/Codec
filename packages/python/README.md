@@ -208,4 +208,4 @@ This fetches `https://qwen.io/.well-known/codec/maps/qwen/qwen2.json`: either a 
 
 ## License
 
-MIT. See [LICENSE](https://github.com/wdunn001/Codec/blob/main/LICENSE).
+AGPL-3.0-or-later. See [LICENSE](https://github.com/wdunn001/Codec/blob/main/LICENSE).

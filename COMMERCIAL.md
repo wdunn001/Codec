@@ -1,39 +1,37 @@
 # Commercial Licensing
 
-Codec is published under the [Business Source License 1.1](LICENSE) (BSL 1.1)
-by Quasarke LLC. The BSL is a source-available license, **not** an OSI-approved
-open source license. Each release auto-converts to Apache License 2.0 four
-years after its publication.
+Codec is published under the [GNU Affero General Public License v3.0 or
+later](LICENSE) (AGPLv3) by Quasarke LLC. AGPLv3 is a free, OSI-approved
+open source license with a copyleft and network-use clause: anyone who
+runs a modified version of Codec as a network service must offer the
+source of their modified version to the users of that service, the same
+as if they had distributed it.
 
 ## When you do NOT need a commercial license
 
-You may use, copy, modify, and redistribute Codec at no cost for any of the
-following:
-
-- **Any non-production use.** Development, evaluation, internal testing,
-  research, education, personal projects, demos, and benchmarks are always
-  free.
-- **Production use by smaller organizations.** You may use Codec in production
-  if your annual gross revenue, combined across you and all of your
-  affiliates, is **less than US $5,000,000**.
-
-"Affiliates" means any entity that controls, is controlled by, or is under
-common control with you, where "control" means ownership of more than 50% of
-the voting securities or equivalent interests. The full text of the
-Additional Use Grant is in [LICENSE](LICENSE).
-
-If your situation falls under either of the above, you do not need to
-contact us, sign anything, or pay anything. The BSL is your license.
+AGPLv3 is free for everyone, with no revenue threshold and no production
+carve-out. If your use, modification, and redistribution of Codec, including
+running it as a network service, already complies with AGPLv3 (most notably:
+you are willing to release the source of any modified version you run as a
+service), you do not need to contact us, sign anything, or pay anything.
+AGPLv3 is your license.
 
 ## When you DO need a commercial license
 
-You need a commercial license from Quasarke LLC if you want to use Codec in
-production and your organization (combined with affiliates) has annual gross
-revenue of **US $5,000,000 or more**.
+You need a commercial license from Quasarke LLC if AGPLv3's terms do not
+work for your organization, typically because you want to:
 
-A commercial license removes the revenue threshold and provides:
+- Run a modified version of Codec as a network service without releasing
+  your modifications under AGPLv3.
+- Embed Codec in a product you distribute under different terms than
+  AGPLv3 permits.
+- Get written terms suitable for enterprise procurement and legal review
+  that do not carry AGPLv3's obligations forward.
 
-- Production use rights without the BSL revenue cap.
+A commercial license removes the AGPLv3 copyleft and network-use obligations
+and provides:
+
+- Production use rights without AGPLv3's share-alike requirement.
 - Written terms suitable for enterprise procurement and legal review.
 - Optional add-ons (support, indemnification, etc.) on request.
 
@@ -60,12 +58,11 @@ We typically respond within a few business days.
 
 ## Notes
 
-- Commits made before the relicense remain available under their original
-  license (MIT) for anyone who already has them. The relicense applies to
-  all future commits and releases.
+- Commits made before this relicense remain available under their original
+  license (MIT or BUSL-1.1, depending on when they were published) for
+  anyone who already has them. The relicense to AGPLv3 applies to all
+  future commits and releases starting with this change.
 - The `maps/` directory in the related `codec-maps` repository contains
   tokenizer data derived from upstream model vendors and is governed solely by each
   upstream vendor's license. See that repository's LICENSE
   and the per-file headers under `maps/` for details.
-- "Business Source License" is a trademark of MariaDB Corporation Ab. The
-  BSL 1.1 license text is used here under the terms granted by MariaDB.

@@ -156,4 +156,4 @@ non-streaming + tool-use paths are followups.
 
 ## License
 
-[BSL-1.1](LICENSE).
+[AGPL-3.0-or-later](LICENSE).

@@ -460,7 +460,7 @@ C99 is the minimum standard. There are no platform-specific intrinsics or syscal
 
 ## License
 
-MIT: see [LICENSE](https://github.com/wdunn001/Codec/blob/main/LICENSE) at the repo root. Vendored deps:
+AGPL-3.0-or-later: see [LICENSE](https://github.com/wdunn001/Codec/blob/main/LICENSE) at the repo root. Vendored deps:
 - `src/sha256.c`: Brad Conte's public domain implementation.
 - `src/jsmn.h`: Serge Zaitsev, MIT license.
 

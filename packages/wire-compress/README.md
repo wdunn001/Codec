@@ -179,4 +179,4 @@ The thresholds were measured for streaming token frames specifically. They gener
 
 ## License
 
-MIT.
+AGPL-3.0-or-later.

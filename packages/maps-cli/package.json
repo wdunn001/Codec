@@ -2,7 +2,7 @@
   "name": "@codecai/maps-cli",
   "version": "0.5.0",
   "description": "Generate Codec tokenizer dialect maps from HuggingFace tokenizer.json files. The 'tsc --declaration' for LLM token vocabularies.",
-  "license": "MIT",
+  "license": "AGPL-3.0-or-later",
   "type": "module",
   "bin": {
     "codecai-maps": "./dist/cli.js"

@@ -17,7 +17,7 @@ Three primitives fall out of the layering:
 - **Tool-call dispatch without detokenization.** `ToolWatcher` matches reserved control IDs in the raw token stream: single 32-bit compare per token, ~100× faster than detokenize+regex. Lives canonically in the [MetaMCP gateway](https://github.com/wdunn001/codec-supervisor/blob/main/Dockerfile.metamcp) but the primitive works in any inference proxy, agent runtime, or middleware.
 - **Cross-vocab agent handoff.** `Translator` carries one model's stream into another's vocabulary via one in-process detokenize/retokenize step. UTF-8 never crosses the wire. Llama-3 → Qwen-2 at 2 K tokens: 30 % less bridge CPU on 15× fewer wire bytes; both paths emit byte-identical Qwen-2 IDs.
 
-Source-available under [BSL 1.1](LICENSE).
+Free and open source under [AGPLv3](LICENSE).
 
 ---
 
@@ -347,8 +347,8 @@ packages/
 dictionaries/      pre-trained zstd dictionaries for the Codec wire (per (vocab, format) for text; per (latent_space, format, pipeline) for v0.3 latents)
 article/
   text-is-the-wrong-wire-format.md   the case for Codec
-LICENSE            BSL 1.1 (auto-Apache-2.0 four years post-publication)
-COMMERCIAL.md      commercial licensing terms above the $5M threshold
+LICENSE            AGPLv3
+COMMERCIAL.md      commercial licensing terms for AGPLv3-incompatible use
 ```
 
 Sister repos:
@@ -520,6 +520,6 @@ What's still on the roadmap:
 
 ## License
 
-**Source license: [BSL 1.1](LICENSE)** by Quasarke LLC. Free for non-production use and for production use under US $5M annual revenue. Each release auto-converts to Apache-2.0 four years after publication. Commercial terms above the threshold: see [COMMERCIAL.md](COMMERCIAL.md) or contact [licensing@quasarke.com](mailto:licensing@quasarke.com).
+**Source license: [AGPL-3.0-or-later](LICENSE)** by Quasarke LLC. Free for everyone, including production and network-service use, provided you release the source of any modified version you run as a service. If that obligation does not work for your organization, see [COMMERCIAL.md](COMMERCIAL.md) or contact [licensing@quasarke.com](mailto:licensing@quasarke.com).
 
-**Contributions** are licensed under BSL 1.1: no separate contributor agreement required.
+**Contributions** are licensed under AGPL-3.0-or-later: no separate contributor agreement required.
